@@ -26,7 +26,7 @@ Experienced IT leader and enterprise software engineer overseeing web architectu
 
 ### 📊 GitHub Activity & Metrics
 
-* 🎯 **Contributions:** Active daily contributor & enterprise infrastructure maintainer
+* 🎯 **Contributions:** Maintaining Laravel packages, infrastructure examples and portfolio projects
 * ⚡ **Workflows:** CI/CD Automation, High-Availability DB Clustered Backups, API Integrations
 * 🔒 **Focus:** Enterprise Security, Zero-Downtime Deployments & Cloud Architecture
 
@@ -36,3 +36,27 @@ Experienced IT leader and enterprise software engineer overseeing web architectu
 * **LinkedIn:** [linkedin.com/in/hirdeshv48](https://linkedin.com/in/hirdeshv48)
 * **Email:** [hirdeshv48@gmail.com](mailto:hirdeshv48@gmail.com)
 * **Organization:** [@VashishthaCorporation](https://github.com/VashishthaCorporation)
+
+
+---
+
+## Featured Projects
+
+| Project | Focus |
+| --- | --- |
+| [Enterprise Laravel Docker](https://github.com/hirdeshvashishtha/enterprise-laravel-docker) | Laravel infrastructure with Docker, Nginx, MySQL and Redis |
+| [Laravel Audit Vault](https://github.com/hirdeshvashishtha/laravel-audit-vault) | Eloquent audit logging and change tracking |
+| [Laravel WebP Turbo](https://github.com/hirdeshvashishtha/laravel-webp-turbo) | Image conversion and responsive delivery |
+| [Omni-Pay Webhook Shield](https://github.com/hirdeshvashishtha/omni-pay-webhook-shield) | Payment webhook verification and idempotency |
+| [Portfolio](https://hirdeshvashishtha.github.io/) | Professional experience and projects |
+
+## Engineering Interests
+
+- Laravel application architecture and automated testing
+- Azure and container infrastructure
+- CI/CD and database reliability
+- Secure payment integrations and audit trails
+
+## Ecosystem Tools
+
+Exploring [Laravel Sail](https://github.com/laravel/sail), [Pest](https://github.com/pestphp/pest), [Larastan](https://github.com/larastan/larastan), [Filament](https://github.com/filamentphp/filament) and [Coolify](https://github.com/coollabsio/coolify).
