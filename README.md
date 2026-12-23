@@ -48,6 +48,7 @@ Experienced IT leader and enterprise software engineer overseeing web architectu
 | [Laravel Audit Vault](https://github.com/hirdeshvashishtha/laravel-audit-vault) | Eloquent audit logging and change tracking |
 | [Laravel WebP Turbo](https://github.com/hirdeshvashishtha/laravel-webp-turbo) | Image conversion and responsive delivery |
 | [Omni-Pay Webhook Shield](https://github.com/hirdeshvashishtha/omni-pay-webhook-shield) | Payment webhook verification and idempotency |
+| [Laravel Deployment Preflight](https://github.com/hirdeshvashishtha/laravel-deployment-preflight) | Read-only CLI checks before deployment |
 | [Portfolio](https://hirdeshvashishtha.github.io/) | Professional experience and projects |
 
 ## Engineering Interests
@@ -60,3 +61,40 @@ Experienced IT leader and enterprise software engineer overseeing web architectu
 ## Ecosystem Tools
 
 Exploring [Laravel Sail](https://github.com/laravel/sail), [Pest](https://github.com/pestphp/pest), [Larastan](https://github.com/larastan/larastan), [Filament](https://github.com/filamentphp/filament) and [Coolify](https://github.com/coollabsio/coolify).
+
+## Use these projects
+
+These repositories are available for reuse. Review each project's README and license before adopting it.
+
+### Deployment checks
+
+Requires PHP 8.2+ and Composer.
+
+```bash
+git clone https://github.com/hirdeshvashishtha/laravel-deployment-preflight.git
+cd laravel-deployment-preflight
+composer install
+composer test
+php bin/preflight --path=/path/to/laravel-app --strict
+```
+
+### Laravel packages
+
+The packages target Laravel 12 and PHP 8.2+. Check the individual README for configuration and limitations. To install directly from GitHub when a package is not on Packagist, add its VCS repository in your Laravel application's directory.
+
+```bash
+composer config repositories.audit-vault vcs https://github.com/hirdeshvashishtha/laravel-audit-vault
+composer require hirdeshvashishtha/laravel-audit-vault:dev-main
+
+composer config repositories.webp-turbo vcs https://github.com/hirdeshvashishtha/laravel-webp-turbo
+composer require hirdeshvashishtha/laravel-webp-turbo:dev-main
+
+composer config repositories.webhook-shield vcs https://github.com/hirdeshvashishtha/omni-pay-webhook-shield
+composer require hirdeshvashishtha/omni-pay-webhook-shield:dev-main
+```
+
+Install only the packages you need. These commands use the development branch. Review and pin a tagged release for production when available. Audit Vault requires a database migration. WebP Turbo requires suitable PHP image extensions. Webhook Shield requires shared Redis and gateway secrets. Validate payment integrations in a sandbox and use durable business idempotency before live processing.
+
+### Local infrastructure
+
+Clone [Enterprise Laravel Docker](https://github.com/hirdeshvashishtha/enterprise-laravel-docker) and follow its README to generate a local Laravel application and start the Docker Compose services.
