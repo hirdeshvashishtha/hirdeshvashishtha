@@ -49,6 +49,8 @@ Experienced IT leader and enterprise software engineer overseeing web architectu
 | [Laravel WebP Turbo](https://github.com/hirdeshvashishtha/laravel-webp-turbo) | Image conversion and responsive delivery |
 | [Omni-Pay Webhook Shield](https://github.com/hirdeshvashishtha/omni-pay-webhook-shield) | Payment webhook verification and idempotency |
 | [Laravel Deployment Preflight](https://github.com/hirdeshvashishtha/laravel-deployment-preflight) | Read-only CLI checks before deployment |
+| [Laravel Runtime Health](https://github.com/hirdeshvashishtha/laravel-runtime-health) | Container liveness and readiness endpoints |
+| [Azure Cost Report](https://github.com/hirdeshvashishtha/azure-cost-report) | Offline Azure cost export analysis |
 | [Portfolio](https://hirdeshvashishtha.github.io/) | Professional experience and projects |
 
 ## Engineering Interests
@@ -98,3 +100,12 @@ Install only the packages you need. These commands use the development branch. R
 ### Local infrastructure
 
 Clone [Enterprise Laravel Docker](https://github.com/hirdeshvashishtha/enterprise-laravel-docker) and follow its README to generate a local Laravel application and start the Docker Compose services.
+
+### Runtime health and Azure cost reporting
+
+```bash
+composer config repositories.runtime-health vcs https://github.com/hirdeshvashishtha/laravel-runtime-health
+composer require hirdeshvashishtha/laravel-runtime-health:dev-main
+```
+
+For Azure cost exports, clone [Azure Cost Report](https://github.com/hirdeshvashishtha/azure-cost-report) and run `python src/azure_cost_report.py examples/cost.csv`. Both projects include setup instructions and tests. Review development-branch dependencies before production use.
