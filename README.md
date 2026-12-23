@@ -44,8 +44,8 @@ Experienced IT leader and enterprise software engineer overseeing web architectu
 
 | Project | Focus |
 | --- | --- |
-| [Local LLM Workbench](https://github.com/hirdeshvashishtha/local-llm-workbench) | Ollama chat and structured extraction API |
-| [Job Hunt Workspace](https://github.com/hirdeshvashishtha/job-hunt-workspace) | Local application tracking, follow-ups and optional AI interview prep |
+| [Local LLM Workbench](https://github.com/hirdeshvashishtha/local-llm-workbench) | Ollama chat, structured extraction and embeddable website chatbot |
+| [Job Hunt Workspace](https://github.com/hirdeshvashishtha/job-hunt-workspace) | Application tracking, Claude agents and skills, cloud deployment guide |
 | [Laravel Vue Full-stack Starter](https://github.com/hirdeshvashishtha/laravel-vue-fullstack-starter) | Vue, Pinia, Vue Router, Vite and Laravel API with tests | 
 | [Enterprise Laravel Docker](https://github.com/hirdeshvashishtha/enterprise-laravel-docker) | Laravel infrastructure with Docker, Nginx, MySQL and Redis |
 | [Laravel Audit Vault](https://github.com/hirdeshvashishtha/laravel-audit-vault) | Eloquent audit logging and change tracking |
@@ -149,3 +149,9 @@ uvicorn jobhunt.main:app --host 127.0.0.1 --port 8000
 ```
 
 Open http://127.0.0.1:8000. Windows activation and optional AI configuration are documented in the project README. Both tools are intended for trusted local use.
+
+
+### Chatbot and cloud guides
+
+- [Website chatbot setup](https://github.com/hirdeshvashishtha/local-llm-workbench/blob/main/docs/website-chatbot.md) — Ollama, OpenAI or Groq configuration and embed code.
+- [Job workspace cloud and Claude guide](https://github.com/hirdeshvashishtha/job-hunt-workspace/blob/main/docs/claude-and-cloud.md) — Claude Code agents, skills and authenticated Render hosting.
