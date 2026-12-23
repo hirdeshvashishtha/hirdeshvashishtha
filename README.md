@@ -44,6 +44,8 @@ Experienced IT leader and enterprise software engineer overseeing web architectu
 
 | Project | Focus |
 | --- | --- |
+| [Local LLM Workbench](https://github.com/hirdeshvashishtha/local-llm-workbench) | Ollama chat and structured extraction API |
+| [Job Hunt Workspace](https://github.com/hirdeshvashishtha/job-hunt-workspace) | Local application tracking, follow-ups and optional AI interview prep |
 | [Laravel Vue Full-stack Starter](https://github.com/hirdeshvashishtha/laravel-vue-fullstack-starter) | Vue, Pinia, Vue Router, Vite and Laravel API with tests | 
 | [Enterprise Laravel Docker](https://github.com/hirdeshvashishtha/enterprise-laravel-docker) | Laravel infrastructure with Docker, Nginx, MySQL and Redis |
 | [Laravel Audit Vault](https://github.com/hirdeshvashishtha/laravel-audit-vault) | Eloquent audit logging and change tracking |
@@ -129,3 +131,21 @@ npm run dev
 ```
 
 Run `php artisan serve` in a second terminal. See the project README for Windows commands and security considerations.
+
+
+### AI and job search tools
+
+[Local LLM Workbench](https://github.com/hirdeshvashishtha/local-llm-workbench) provides a local Ollama API for chat and structured extraction. Install Ollama and pull a model separately.
+
+[Job Hunt Workspace](https://github.com/hirdeshvashishtha/job-hunt-workspace) includes a browser dashboard, application history, skill comparison, CSV export and optional AI interview preparation.
+
+```bash
+git clone https://github.com/hirdeshvashishtha/job-hunt-workspace.git
+cd job-hunt-workspace
+python -m venv .venv
+source .venv/bin/activate
+pip install -e '.[test]'
+uvicorn jobhunt.main:app --host 127.0.0.1 --port 8000
+```
+
+Open http://127.0.0.1:8000. Windows activation and optional AI configuration are documented in the project README. Both tools are intended for trusted local use.
