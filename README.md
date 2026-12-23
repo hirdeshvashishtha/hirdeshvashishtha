@@ -44,6 +44,7 @@ Experienced IT leader and enterprise software engineer overseeing web architectu
 
 | Project | Focus |
 | --- | --- |
+| [Laravel Vue Full-stack Starter](https://github.com/hirdeshvashishtha/laravel-vue-fullstack-starter) | Vue, Pinia, Vue Router, Vite and Laravel API with tests | 
 | [Enterprise Laravel Docker](https://github.com/hirdeshvashishtha/enterprise-laravel-docker) | Laravel infrastructure with Docker, Nginx, MySQL and Redis |
 | [Laravel Audit Vault](https://github.com/hirdeshvashishtha/laravel-audit-vault) | Eloquent audit logging and change tracking |
 | [Laravel WebP Turbo](https://github.com/hirdeshvashishtha/laravel-webp-turbo) | Image conversion and responsive delivery |
@@ -109,3 +110,22 @@ composer require hirdeshvashishtha/laravel-runtime-health:dev-main
 ```
 
 For Azure cost exports, clone [Azure Cost Report](https://github.com/hirdeshvashishtha/azure-cost-report) and run `python src/azure_cost_report.py examples/cost.csv`. Both projects include setup instructions and tests. Review development-branch dependencies before production use.
+
+
+### Full-stack starter
+
+[Laravel Vue Full-stack Starter](https://github.com/hirdeshvashishtha/laravel-vue-fullstack-starter) includes a persistent task demo, API tests and GitHub Actions. Requires PHP 8.2+, Composer 2 and Node.js 22.12+.
+
+```bash
+git clone https://github.com/hirdeshvashishtha/laravel-vue-fullstack-starter.git
+cd laravel-vue-fullstack-starter
+composer install
+npm ci
+cp .env.example .env
+php artisan key:generate
+touch database/database.sqlite
+php artisan migrate
+npm run dev
+```
+
+Run `php artisan serve` in a second terminal. See the project README for Windows commands and security considerations.
